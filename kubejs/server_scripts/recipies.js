@@ -8093,6 +8093,10 @@ event.recipes.tfmg.vat_machine_recipe(
 	event.remove({ output: 'twigs:cracked_bricks', type: 'minecraft:smelting' });
 
 	event.smoking("twigs:cracked_bricks", "minecraft:bricks");
+
+	//Bits n Bobs weathered metal
+	event.recipes.create.splashing("bits_n_bobs:weathered_metal_girder", "create:metal_girder");
+	event.recipes.create.splashing("bits_n_bobs:weathered_metal_bracket", "create:metal_bracket");
 });
 
 console.info("Recipies Loaded.");
