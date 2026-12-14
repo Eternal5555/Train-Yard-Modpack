@@ -1,9 +1,9 @@
 {
-  "neoforge-21.1.247 (modloader)": {
-    "jarName": "neoforge-21.1.247 (modloader)",
+  "neoforge-21.1.255 (modloader)": {
+    "jarName": "neoforge-21.1.255 (modloader)",
     "modId": "neoforge",
     "name": "neoforge",
-    "version": "neoforge-21.1.247"
+    "version": "neoforge-21.1.255"
   },
   "accessories-neoforge-1.1.0-beta.53+1.21.1.jar": {
     "jarName": "accessories-neoforge-1.1.0-beta.53+1.21.1.jar",
@@ -133,6 +133,14 @@
     "curseForgeHash": 3053351722,
     "modrinthHash": "1461d8e46391efd32a3085150e86094c9f6f5c9d"
   },
+  "baguettelib-1.21.1-NeoForge-2.0.7.jar": {
+    "jarName": "baguettelib-1.21.1-NeoForge-2.0.7.jar",
+    "modId": "baguettelib",
+    "name": "BaguetteLib",
+    "version": "2.0.7",
+    "curseForgeHash": 3626973687,
+    "modrinthHash": "3f4d8f7548a71a93ac60feefad0722d92a42d4bd"
+  },
   "beautify-neoforge-1.21.1-2.0.2.jar": {
     "jarName": "beautify-neoforge-1.21.1-2.0.2.jar",
     "modId": "beautify",
@@ -189,13 +197,13 @@
     "curseForgeHash": 1559164094,
     "modrinthHash": "6b2d5ee0f19918387a581e041ee0748af6990473"
   },
-  "bobby-5.2.4.1+mc1.21.jar": {
-    "jarName": "bobby-5.2.4.1+mc1.21.jar",
+  "bobby_reneoforged-5.2.4-0.4+mc1.21.jar": {
+    "jarName": "bobby_reneoforged-5.2.4-0.4+mc1.21.jar",
     "modId": "bobby",
-    "name": "Bobby",
-    "version": "5.2.4.1+mc1.21",
-    "curseForgeHash": 2440177248,
-    "modrinthHash": "6f79364441347b59ccdfd224da5f894c0179330b"
+    "name": "Bobby ReNeoForged",
+    "version": "5.2.4-0.4+mc1.21",
+    "curseForgeHash": 843644155,
+    "modrinthHash": "42879aedd7eeb476a02f077807f06981d5db3930"
   },
   "bookshelf-neoforge-1.21.1-21.1.81.jar": {
     "jarName": "bookshelf-neoforge-1.21.1-21.1.81.jar",
@@ -434,6 +442,14 @@
     "curseForgeHash": 275210960,
     "modrinthHash": "7a6eae4bc851786c6519c8cac956b406cb71a8eb"
   },
+  "create_blueprinted-2.2.4.jar": {
+    "jarName": "create_blueprinted-2.2.4.jar",
+    "modId": "create_blueprinted",
+    "name": "Create: Blueprinted",
+    "version": "2.2.4",
+    "curseForgeHash": 614489701,
+    "modrinthHash": "bef312d03432400ae848276810ddc715c78367e9"
+  },
   "create_configured-1.3.4.jar": {
     "jarName": "create_configured-1.3.4.jar",
     "modId": "create_configured",
@@ -562,14 +578,6 @@
     "curseForgeHash": 1238418262,
     "modrinthHash": "34d57efcc56c043f89c61f169944d7b95c11f504"
   },
-  "death_keeper-1.0b.jar": {
-    "jarName": "death_keeper-1.0b.jar",
-    "modId": "death_keeper",
-    "name": "Death Keeper",
-    "version": "1.0b",
-    "curseForgeHash": 1623567898,
-    "modrinthHash": "e923deaef77c84fe184eb18fef27dd953e4de031"
-  },
   "DecorativeBlocks-Reborn-neoforge-1.21.1-6.0.2.jar": {
     "jarName": "DecorativeBlocks-Reborn-neoforge-1.21.1-6.0.2.jar",
     "modId": "decorative_blocks",
@@ -673,14 +681,6 @@
     "version": "7.1",
     "curseForgeHash": 1249730238,
     "modrinthHash": "56de40b237ff44dbf1bb68844e0f118607902684"
-  },
-  "entityculling-neoforge-1.10.5-mc1.21.1.jar": {
-    "jarName": "entityculling-neoforge-1.10.5-mc1.21.1.jar",
-    "modId": "entityculling",
-    "name": "EntityCulling",
-    "version": "1.10.5",
-    "curseForgeHash": 2247657042,
-    "modrinthHash": "420d0006dbc0a20b1c2dd0b3c7c20ddb5cc51fcf"
   },
   "etched-5.1.0.jar": {
     "jarName": "etched-5.1.0.jar",
@@ -841,6 +841,22 @@
     "version": "1.8",
     "curseForgeHash": 1193908577,
     "modrinthHash": "1894d2f0dd0c275aea0f1a6265ebd5715569c208"
+  },
+  "gravestone-neoforge-1.21.1-1.0.40.jar": {
+    "jarName": "gravestone-neoforge-1.21.1-1.0.40.jar",
+    "modId": "gravestone",
+    "name": "Gravestone Mod",
+    "version": "1.21.1-1.0.40",
+    "curseForgeHash": 4069622433,
+    "modrinthHash": "97230b93af34ac6581ed36b0cc98f6b16b06c04e"
+  },
+  "gravestonecurioscompat-1.21.1-NeoForge-4.0.2.jar": {
+    "jarName": "gravestonecurioscompat-1.21.1-NeoForge-4.0.2.jar",
+    "modId": "gravestonecurioscompat",
+    "name": "Gravestone Curios Compatibility",
+    "version": "4.0.2",
+    "curseForgeHash": 3268995161,
+    "modrinthHash": "3674669dcacef907369219ed3869c83889e4f1ee"
   },
   "guideme-21.1.17.jar": {
     "jarName": "guideme-21.1.17.jar",
@@ -1055,13 +1071,13 @@
     "curseForgeHash": 1572575945,
     "modrinthHash": "73d0c0f2f751c5ea3c05298d616d19a04eebab20"
   },
-  "maplink-neoforge-4.5.1-1.21-1.21.1.jar": {
-    "jarName": "maplink-neoforge-4.5.1-1.21-1.21.1.jar",
+  "maplink-neoforge-4.6.0-1.21-1.21.1.jar": {
+    "jarName": "maplink-neoforge-4.6.0-1.21-1.21.1.jar",
     "modId": "maplink",
     "name": "Map Link",
-    "version": "4.5.1",
-    "curseForgeHash": 651811157,
-    "modrinthHash": "469fef948234e1494202bd693bce93557bae4864"
+    "version": "4.6.0",
+    "curseForgeHash": 244924312,
+    "modrinthHash": "493251a6117d8480c2dfbfed1a8081494b79df3d"
   },
   "mcw-bridges-3.1.2-mc1.21.1neoforge.jar": {
     "jarName": "mcw-bridges-3.1.2-mc1.21.1neoforge.jar",
@@ -1215,13 +1231,13 @@
     "curseForgeHash": 1811166438,
     "modrinthHash": "e17417eee213aac8291ff8bad1c6a5f710636b72"
   },
-  "open-parties-and-claims-neoforge-1.21.1-0.30.3.jar": {
-    "jarName": "open-parties-and-claims-neoforge-1.21.1-0.30.3.jar",
+  "open-parties-and-claims-neoforge-1.21.1-0.31.6.jar": {
+    "jarName": "open-parties-and-claims-neoforge-1.21.1-0.31.6.jar",
     "modId": "openpartiesandclaims",
     "name": "Open Parties and Claims",
-    "version": "0.30.3",
-    "curseForgeHash": 3197896111,
-    "modrinthHash": "07d0dc7f42ad988065b1280d1452f3fed00f3fba"
+    "version": "0.31.6",
+    "curseForgeHash": 2206236675,
+    "modrinthHash": "6d0ebc84bbb75322cb0ab45ffef6a54d3bc6adef"
   },
   "owo-lib-neoforge-0.12.15.5-beta.1+1.21.jar": {
     "jarName": "owo-lib-neoforge-0.12.15.5-beta.1+1.21.jar",
@@ -1254,14 +1270,6 @@
     "version": "1.21.1-NeoForge-5.1.3",
     "curseForgeHash": 3346854660,
     "modrinthHash": "7140974a26a2cd79cdc7b85ab4e834916eacc7f1"
-  },
-  "Pehkui-3.8.3+1.21-neoforge.jar": {
-    "jarName": "Pehkui-3.8.3+1.21-neoforge.jar",
-    "modId": "pehkui",
-    "name": "Pehkui",
-    "version": "3.8.3+1.21-neoforge",
-    "curseForgeHash": 1271357501,
-    "modrinthHash": "4ae35b04b0fca7b170417a12d6da6a693281574b"
   },
   "pipeorgans-0.8.2+1.21.1.jar": {
     "jarName": "pipeorgans-0.8.2+1.21.1.jar",
@@ -1351,6 +1359,14 @@
     "curseForgeHash": 1091566923,
     "modrinthHash": "6f7e53f39eb477d7cee8e21af215cd3db698deda"
   },
+  "recipeitemsync-3.0.1.jar": {
+    "jarName": "recipeitemsync-3.0.1.jar",
+    "modId": "recipeitemsync",
+    "name": "Recipe Item Sync",
+    "version": "3.0.1",
+    "curseForgeHash": 3548536684,
+    "modrinthHash": "56cc59770d9ce09832de6595e9e553ab78ef81d3"
+  },
   "redirected-neoforge-1.0.0-1.21.1.jar": {
     "jarName": "redirected-neoforge-1.0.0-1.21.1.jar",
     "modId": "redirected",
@@ -1374,6 +1390,22 @@
     "version": "1.0.22",
     "curseForgeHash": 2252929595,
     "modrinthHash": "6c209e6b755ff26218efd55aedf2dea49183d29b"
+  },
+  "reliable_recipes-neoforge-1.21.1-3.1.8.jar": {
+    "jarName": "reliable_recipes-neoforge-1.21.1-3.1.8.jar",
+    "modId": "reliable_recipes",
+    "name": "Reliable Recipes",
+    "version": "3.1.8",
+    "curseForgeHash": 3728531236,
+    "modrinthHash": "d139996d195039af93e40bda1f4ffc9f77872c5c"
+  },
+  "reliable_remover-neoforge-1.21.1-3.1.1.jar": {
+    "jarName": "reliable_remover-neoforge-1.21.1-3.1.1.jar",
+    "modId": "reliable_remover",
+    "name": "Reliable Remover",
+    "version": "3.1.1",
+    "curseForgeHash": 65137602,
+    "modrinthHash": "3bc885571f4ac5e76bbbf3c6b5aacb326d947dce"
   },
   "resourcefullib-neoforge-1.21-3.0.12.jar": {
     "jarName": "resourcefullib-neoforge-1.21-3.0.12.jar",
@@ -1567,13 +1599,21 @@
     "curseForgeHash": 1619159138,
     "modrinthHash": "744394d979b422be560babf9df7a6800ede9ac5b"
   },
-  "tfmg-1.2.2c.jar": {
-    "jarName": "tfmg-1.2.2c.jar",
+  "tfmg-1.21.1-1.3.2a-community.jar": {
+    "jarName": "tfmg-1.21.1-1.3.2a-community.jar",
     "modId": "tfmg",
     "name": "Create: The Factory Must Grow",
-    "version": "1.2.2c",
-    "curseForgeHash": 1144631013,
-    "modrinthHash": "7d0330e92898ad4d8a60b59fb272c95aef80de96"
+    "version": "1.3.2a-community",
+    "curseForgeHash": 1501095725,
+    "modrinthHash": "32db66ef75c8e1b956683c1caa06d0e28ff3aba1"
+  },
+  "tfmgjs-1.21.1-1.2.0.jar": {
+    "jarName": "tfmgjs-1.21.1-1.2.0.jar",
+    "modId": "tfmgjs",
+    "name": "KubeJS TFMG",
+    "version": "1.21.1-1.2.0",
+    "curseForgeHash": 450764288,
+    "modrinthHash": "26acbc36a2a33f1bab3772c55a4468ce16f83f1e"
   },
   "ToolBelt-1.21.1-2.2.10.jar": {
     "jarName": "ToolBelt-1.21.1-2.2.10.jar",
@@ -1694,22 +1734,6 @@
     "curseForgeHash": 3906132606,
     "modrinthHash": "4ac26b9dcbfb3dac396d4c547ebf2994952e03c3"
   },
-  "worldedit-mod-7.3.8.jar": {
-    "jarName": "worldedit-mod-7.3.8.jar",
-    "modId": "worldedit",
-    "name": "WorldEdit",
-    "version": "7.3.8+6939-7d32b45",
-    "curseForgeHash": 683807693,
-    "modrinthHash": "924fe181a29bd66be6783f6d589968ab0ee02250"
-  },
-  "WorldEditCUI-NeoForge-1.21.1+01-SNAPSHOT.jar": {
-    "jarName": "WorldEditCUI-NeoForge-1.21.1+01-SNAPSHOT.jar",
-    "modId": "worldeditcui",
-    "name": "WorldEditCUI",
-    "version": "1.21.1+01-SNAPSHOT",
-    "curseForgeHash": 1807615123,
-    "modrinthHash": "5ed7b0950b0f3187d874d90fd9fed6828084cc53"
-  },
   "wwoo-2.3.4.jar": {
     "jarName": "wwoo-2.3.4.jar",
     "modId": "wwoo",
@@ -1718,29 +1742,21 @@
     "curseForgeHash": 1573873399,
     "modrinthHash": "1e26a8ea18cf133fffd900dce5c3393ee2f81e6c"
   },
-  "xaerominimap-neoforge-1.21.1-26.4.2.jar": {
-    "jarName": "xaerominimap-neoforge-1.21.1-26.4.2.jar",
+  "xaerominimap-neoforge-1.21.1-26.5.0.jar": {
+    "jarName": "xaerominimap-neoforge-1.21.1-26.5.0.jar",
     "modId": "xaerominimap",
     "name": "Xaero\u0027s Minimap",
-    "version": "26.4.2",
-    "curseForgeHash": 139279625,
-    "modrinthHash": "21b3232e62dabcbb5bf28866481e8de2c0ccb780"
+    "version": "26.5.0",
+    "curseForgeHash": 2862955605,
+    "modrinthHash": "7553dddbe478d1c8c15198090217e723d27f79c4"
   },
-  "xaerotrainmap-1.0.0.jar": {
-    "jarName": "xaerotrainmap-1.0.0.jar",
-    "modId": "xaerotrainmap",
-    "name": "Xaero Train Map",
-    "version": "1.0.0",
-    "curseForgeHash": 1985788456,
-    "modrinthHash": "4b9d3a53247b2f3977e32b246be5aeb131504eae"
-  },
-  "xaeroworldmap-neoforge-1.21.1-1.45.0.jar": {
-    "jarName": "xaeroworldmap-neoforge-1.21.1-1.45.0.jar",
+  "xaeroworldmap-neoforge-1.21.1-1.46.0.jar": {
+    "jarName": "xaeroworldmap-neoforge-1.21.1-1.46.0.jar",
     "modId": "xaeroworldmap",
     "name": "Xaero\u0027s World Map",
-    "version": "1.45.0",
-    "curseForgeHash": 2926975372,
-    "modrinthHash": "f243d6877ab32333f27bf27ad1e9eb600361e6aa"
+    "version": "1.46.0",
+    "curseForgeHash": 1536258866,
+    "modrinthHash": "82b4ae6c0f2e13f02cbdc1325342909ed083fc24"
   },
   "yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar": {
     "jarName": "yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
