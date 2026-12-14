@@ -2694,7 +2694,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "b14b3d7f88512f23bccca8e2f133e52e84307679b6eba4e818ce13e8f87e503d"
+hash = "bfd585d193a73549fd3276833f477a2405a2da45c8764f9ca38c6d3bc65a6b79"
 metafile = true
 
 [[files]]
@@ -3039,7 +3039,7 @@ metafile = true
 
 [[files]]
 file = "mods/vivecraft.pw.toml"
-hash = "ea0413c80dea2f9214472f16e8dda2d7178e20255199256440f18962927e14ff"
+hash = "61f188cfc0503efea234dea27e31705964080882ef3f31d86bc9f7e68119a6c7"
 metafile = true
 
 [[files]]
