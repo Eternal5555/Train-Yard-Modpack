@@ -298,7 +298,7 @@ hash = "b160bd8a1ee2b184a760768535b7bdb60f321140296763d4e5de0148dbdbd3f1"
 
 [[files]]
 file = "config/fancymenu/customization/ty_title_screen.txt"
-hash = "fa7c7a2b2b5ed4ffbef76c506eee652242cdf03c827376b04a19e5d8da48f7d8"
+hash = "2705372c00ce26db106c46dcae432b7d4bc245bb9d0a18eb660dd59d4678dd6b"
 
 [[files]]
 file = "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget"
