@@ -5989,19 +5989,19 @@ event.recipes.tfmg.vat_machine_recipe(
 	const castingottypeMinecraft = ["iron", "gold", "copper", "netherite"];
 	
 	for (const type of castingottypeMinecraft) {
-		event.recipes.tfmg.casting(Fluid.of(`kubejs:molten_${type}`, 144), `minecraft:${type}_ingot`, 80)
+		event.recipes.tfmg.casting(Fluid.of(`kubejs:molten_${type}`, 90), `minecraft:${type}_ingot`, 80)
 	}
 
 	const castingottypeCreate = ["zinc", "brass"];
 	
 	for (const type of castingottypeCreate) {
-		event.recipes.tfmg.casting(Fluid.of(`kubejs:molten_${type}`, 144), `create:${type}_ingot`, 80)
+		event.recipes.tfmg.casting(Fluid.of(`kubejs:molten_${type}`, 90), `create:${type}_ingot`, 80)
 	}
 
 	const castingottypeCreateAddition = ["electrum"];
 	
 	for (const type of castingottypeCreateAddition) {
-		event.recipes.tfmg.casting(Fluid.of(`kubejs:molten_${type}`, 144), `createaddition:${type}_ingot`, 80)
+		event.recipes.tfmg.casting(Fluid.of(`kubejs:molten_${type}`, 90), `createaddition:${type}_ingot`, 80)
 	}
 
 	const castingottypeTFMG = [
@@ -6013,28 +6013,28 @@ event.recipes.tfmg.vat_machine_recipe(
 	];
 	
 	for (const type of castingottypeTFMG) {
-		event.recipes.tfmg.casting(Fluid.of(`kubejs:molten_${type}`, 144), `tfmg:${type}_ingot`, 80)
+		event.recipes.tfmg.casting(Fluid.of(`kubejs:molten_${type}`, 90), `tfmg:${type}_ingot`, 80)
 	}
 
 	const castingottypeKubeJS = ["silver"];
 	
 	for (const type of castingottypeKubeJS) {
-		event.recipes.tfmg.casting(Fluid.of(`kubejs:molten_${type}`, 144), `kubejs:${type}_ingot`, 80)
+		event.recipes.tfmg.casting(Fluid.of(`kubejs:molten_${type}`, 90), `kubejs:${type}_ingot`, 80)
 	}
 	
-	event.recipes.tfmg.casting(Fluid.of("kubejs:synthetic_lithium_solution", 144), "tfmg:lithium_ingot", 80)
+	event.recipes.tfmg.casting(Fluid.of("kubejs:synthetic_lithium_solution", 90), "tfmg:lithium_ingot", 80)
 	
-	event.recipes.tfmg.casting(Fluid.of("kubejs:molten_sodium_lead_alloy", 144), "kubejs:sodium_lead_alloy", 80)
+	event.recipes.tfmg.casting(Fluid.of("kubejs:molten_sodium_lead_alloy", 90), "kubejs:sodium_lead_alloy", 80)
 	
-	event.recipes.tfmg.casting(Fluid.of("kubejs:molten_sodium", 144), "kubejs:sodium", 80)
+	event.recipes.tfmg.casting(Fluid.of("kubejs:molten_sodium", 90), "kubejs:sodium", 80)
 	
-	event.recipes.tfmg.casting(Fluid.of("kubejs:improved_molten_plastic", 144), "tfmg:plastic_sheet", 200)
+	event.recipes.tfmg.casting(Fluid.of("kubejs:improved_molten_plastic", 90), "tfmg:plastic_sheet", 200)
 	
-	event.recipes.tfmg.casting(Fluid.of("kubejs:condensed_carbon_mixture", 144), "tfmg:graphite_electrode", 200)
+	event.recipes.tfmg.casting(Fluid.of("kubejs:condensed_carbon_mixture", 90), "tfmg:graphite_electrode", 200)
 	
-	event.recipes.tfmg.casting(Fluid.of("kubejs:synthetic_sponge_mixture", 144), "minecraft:sponge", 100)
+	event.recipes.tfmg.casting(Fluid.of("kubejs:synthetic_sponge_mixture", 90), "minecraft:sponge", 100)
 	
-	event.recipes.tfmg.casting(Fluid.of("kubejs:molten_membrane", 144), "minecraft:barrier", 100)
+	event.recipes.tfmg.casting(Fluid.of("kubejs:molten_membrane", 90), "minecraft:barrier", 100)
 
 	//Liquid Burning (CreateAddition)
 

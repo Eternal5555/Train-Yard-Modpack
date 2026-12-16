@@ -1898,7 +1898,7 @@ hash = "b5716b6b3d92e6bdca3df4b8372cdd914cd4b1f0a30e8be1482f71174b4a3ee5"
 
 [[files]]
 file = "kubejs/server_scripts/recipies.js"
-hash = "43fa9b3b290706466b6cbbca473599a5aba794925b455af135e0446cc31510c9"
+hash = "41b34dabe0e0ad5caa250a69fb1e05c05595b0ceb6290307599b7ea996f7dac9"
 
 [[files]]
 file = "kubejs/server_scripts/tags.js"
