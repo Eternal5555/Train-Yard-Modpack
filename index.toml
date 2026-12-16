@@ -1898,7 +1898,7 @@ hash = "b5716b6b3d92e6bdca3df4b8372cdd914cd4b1f0a30e8be1482f71174b4a3ee5"
 
 [[files]]
 file = "kubejs/server_scripts/recipies.js"
-hash = "41b34dabe0e0ad5caa250a69fb1e05c05595b0ceb6290307599b7ea996f7dac9"
+hash = "ff52b8dc6c194f8f944835e7173ec14e031142783c23cb75cd05d4d63d9e0c33"
 
 [[files]]
 file = "kubejs/server_scripts/tags.js"
@@ -2589,7 +2589,7 @@ metafile = true
 
 [[files]]
 file = "mods/kubejs-tfmg.pw.toml"
-hash = "907c68e4fd3f3f2c0dde592306b8b795bf44fd9dbcc65dc493880f23fba28a24"
+hash = "075122fb02c2cfd6ef4736c1eb1536b1322a8dbd5503a069f753ebd419f1965f"
 metafile = true
 
 [[files]]
@@ -2984,7 +2984,7 @@ metafile = true
 
 [[files]]
 file = "mods/tfmg-community-edition.pw.toml"
-hash = "aef8922d29952bc613515e87e2baeee1e047b9ad7604df26dd257fe112215657"
+hash = "af4ae1e5cb9f0bd5da10888fd605b5829bc57d426fa3276730c12a881bf0a287"
 metafile = true
 
 [[files]]
