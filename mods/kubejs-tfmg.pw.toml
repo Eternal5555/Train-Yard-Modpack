@@ -1,13 +1,13 @@
 name = "KubeJS TFMG"
-filename = "tfmgjs-1.21.1-1.2.8.jar"
+filename = "tfmgjs-1.21.1-1.2.9.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/HXlL9LeK/versions/8swmtqE6/tfmgjs-1.21.1-1.2.8.jar"
+url = "https://cdn.modrinth.com/data/HXlL9LeK/versions/TqNt3l8m/tfmgjs-1.21.1-1.2.9.jar"
 hash-format = "sha512"
-hash = "6af46fb76650e4be8b8892645939127547117909dd3eefddd9146f0e1d65871b005998b2460c4cdde0c15c436fd335633f973afdc790f101f3b1fabb7ead7a54"
+hash = "c7d00c32b4784aa32df413a83978aefcc95c688775ad073b9bf2c2b1e2940dc6d6ab44416308b5bf3ce5f6507330518aaaa06b4cdf50316390bb75b6335b979c"
 
 [update]
 [update.modrinth]
 mod-id = "HXlL9LeK"
-version = "8swmtqE6"
+version = "TqNt3l8m"
