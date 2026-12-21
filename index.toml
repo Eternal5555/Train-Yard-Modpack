@@ -458,7 +458,7 @@ hash = "bf21784f00c7304d8595dae7e5bbb62ea29342e7e92f60e7b2ca31f2cdd1aa48"
 
 [[files]]
 file = "config/maplink/general.json5"
-hash = "5609f7afe7304dd572a71db4c08bebceb7f4dbd052fa738f4185491026415cf3"
+hash = "14c16ccf765a04dabe523d348a84f67381d44249df65e96d0a19087df60331e3"
 
 [[files]]
 file = "config/modernfix-common.toml"
@@ -2785,6 +2785,11 @@ metafile = true
 [[files]]
 file = "mods/platform.pw.toml"
 hash = "3c65a8f21aaef8027725c78919c9df619487cff48e9a3b46c05bf301ad451ca7"
+metafile = true
+
+[[files]]
+file = "mods/player-animation-library.pw.toml"
+hash = "652ffdf99802d5de1dbf8a82c2d86dc95fe56cf8d6fd51642feb7a17d21e4e3a"
 metafile = true
 
 [[files]]
