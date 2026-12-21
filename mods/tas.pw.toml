@@ -1,0 +1,13 @@
+name = "Take a Seat!"
+filename = "takeaseat-1.0.5-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Gg7qMzxE/versions/VMOIOaAI/takeaseat-1.0.5-1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "173aac7678a8cdcedf812c71974a1f40126a4ec2d0a1e52df2face695e5cec285c66696cc97382834b4efe1ddb1434e2c78c0f9f303333507346d201fc917ac8"
+
+[update]
+[update.modrinth]
+mod-id = "Gg7qMzxE"
+version = "VMOIOaAI"

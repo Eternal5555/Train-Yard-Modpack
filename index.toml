@@ -2898,11 +2898,6 @@ hash = "51360d5511c94affc4ba91372b0f01e8bdfd9882effc7e04c67ed01a6c6742b8"
 metafile = true
 
 [[files]]
-file = "mods/sitting+.pw.toml"
-hash = "6849cbe791205308a6cb7e6d06172dca663446f7c6573ee2ce10f537aef9f16a"
-metafile = true
-
-[[files]]
 file = "mods/smooth-chunk-save.pw.toml"
 hash = "ff6934dbf3203c63dbdab3b2b3a89e82c047ad22db63d8511d737a489aac743c"
 metafile = true
@@ -2975,6 +2970,11 @@ metafile = true
 [[files]]
 file = "mods/talkbubbles.pw.toml"
 hash = "46c7d8159ca4cbe1f87a1c30677cec9d4a9bcbdb3aae24dc957b081fb80eb3ae"
+metafile = true
+
+[[files]]
+file = "mods/tas.pw.toml"
+hash = "3fd1f7d9ecb7404188cf4d29ca745eddd72e1711e0c8775700c8b6842d2e25ed"
 metafile = true
 
 [[files]]
