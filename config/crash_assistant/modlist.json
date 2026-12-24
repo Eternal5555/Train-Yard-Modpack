@@ -1319,6 +1319,14 @@
     "curseForgeHash": 533269171,
     "modrinthHash": "05be8ddcc78532b9a5520c718edc6c971cd0057c"
   },
+  "PlayerAnimationLibNeoforge-1.1.7+mc.1.21.1.jar": {
+    "jarName": "PlayerAnimationLibNeoforge-1.1.7+mc.1.21.1.jar",
+    "modId": "player_animation_library",
+    "name": "Player Animation Library",
+    "version": "1.1.7+mc.1.21.1",
+    "curseForgeHash": 560173383,
+    "modrinthHash": "1acc6b8ebba80d29bb6de864d8e3a9576251dc9d"
+  },
   "polymorph-neoforge-1.1.0+1.21.1.jar": {
     "jarName": "polymorph-neoforge-1.1.0+1.21.1.jar",
     "modId": "polymorph",
@@ -1487,14 +1495,6 @@
     "curseForgeHash": 371004159,
     "modrinthHash": "b7dc69f639ab4b0196de03fcd8015f564ac526dd"
   },
-  "sittingplus-2.0.6-1.21.1-FABRIC.jar": {
-    "jarName": "sittingplus-2.0.6-1.21.1-FABRIC.jar",
-    "modId": "sittingplus",
-    "name": "sittingplus",
-    "version": "2.0.6",
-    "curseForgeHash": 1536154714,
-    "modrinthHash": "20a77b0400ff554cb9e0a27062cb2119219bc387"
-  },
   "smoothchunk-1.21-4.1.jar": {
     "jarName": "smoothchunk-1.21-4.1.jar",
     "modId": "smoothchunk",
@@ -1607,6 +1607,14 @@
     "curseForgeHash": 1055579342,
     "modrinthHash": "f93ecd5d8dbbb86f9e80a887dafa75ded4fade9c"
   },
+  "takeaseat-1.0.5-1.21.1-neoforge.jar": {
+    "jarName": "takeaseat-1.0.5-1.21.1-neoforge.jar",
+    "modId": "takeaseat",
+    "name": "Take a Seat",
+    "version": "1.0.5",
+    "curseForgeHash": 2801050617,
+    "modrinthHash": "23bb39531436ae95d39e7a76608e5956db7c3911"
+  },
   "talkbubbles-1.0.8.jar": {
     "jarName": "talkbubbles-1.0.8.jar",
     "modId": "talkbubbles",
@@ -1623,21 +1631,29 @@
     "curseForgeHash": 1619159138,
     "modrinthHash": "744394d979b422be560babf9df7a6800ede9ac5b"
   },
-  "tfmg-1.21.1-1.3.3-community.jar": {
-    "jarName": "tfmg-1.21.1-1.3.3-community.jar",
+  "tfmg-1.21.1-1.3.3a-community.jar": {
+    "jarName": "tfmg-1.21.1-1.3.3a-community.jar",
     "modId": "tfmg",
     "name": "Create: The Factory Must Grow",
-    "version": "1.3.3-community",
-    "curseForgeHash": 3499500479,
-    "modrinthHash": "2428d224db5773137136dafd79630e59a3aeee22"
+    "version": "1.3.3a-community",
+    "curseForgeHash": 3376784711,
+    "modrinthHash": "05869fc36732f40c1a23770208b0b7cb649373a6"
   },
-  "tfmgjs-1.21.1-1.2.0.jar": {
-    "jarName": "tfmgjs-1.21.1-1.2.0.jar",
+  "tfmg-1.21.1-1.3.4-community-build.369.jar": {
+    "jarName": "tfmg-1.21.1-1.3.4-community-build.369.jar",
+    "modId": "tfmg",
+    "name": "Create: The Factory Must Grow",
+    "version": "1.3.4-community",
+    "curseForgeHash": 48677445,
+    "modrinthHash": "bf0ec313021d459db29fe0b893f15418cbd54f88"
+  },
+  "tfmgjs-1.21.1-1.2.9.jar": {
+    "jarName": "tfmgjs-1.21.1-1.2.9.jar",
     "modId": "tfmgjs",
     "name": "KubeJS TFMG",
-    "version": "1.21.1-1.2.0",
-    "curseForgeHash": 450764288,
-    "modrinthHash": "26acbc36a2a33f1bab3772c55a4468ce16f83f1e"
+    "version": "1.21.1-1.2.9",
+    "curseForgeHash": 2755480106,
+    "modrinthHash": "7e9eb611a1b3f28f9d623eed7c27f1dbbc41875b"
   },
   "ToolBelt-1.21.1-2.2.10.jar": {
     "jarName": "ToolBelt-1.21.1-2.2.10.jar",

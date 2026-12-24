@@ -138,7 +138,7 @@ hash = "59da1a25472485880a33644782ff04db3481fbfbb2ef1504df27fe2c5aef251c"
 
 [[files]]
 file = "config/crash_assistant/modlist.json"
-hash = "fefbe1142309e7b97765271b39fc7978997b67500a519d0fd57e899a4d37b997"
+hash = "8be7449f2ffcdb8e56a70ea22db552f2e6ffa1fd5a0bf3b2131bfcb64457807a"
 
 [[files]]
 file = "config/crash_assistant/problematic_mods_config.json"
