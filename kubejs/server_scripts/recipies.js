@@ -201,9 +201,9 @@ ServerEvents.recipes((event) => {
 	event.remove({ id: "tfmg:coking/coal" });
 	event.remove({ id: "tfmg:coking/charcoal" });
 	event.remove({ id: "tfmg:casting/cinderblock" });
-	event.remove({ id: "tfmg:vat_machine_recipe/naphtha" });
-	event.remove({ id: "tfmg:vat_machine_recipe/aluminum" });
-	event.remove({ id: "tfmg:vat_machine_recipe/arc_furnace_steel" });
+	event.remove({ id: "tfmg:vat/naphtha" });
+	event.remove({ id: "tfmg:vat/aluminum" });
+	event.remove({ id: "tfmg:vat/arc_furnace_steel" });
 	event.remove({ id: "tfmg:industrial_blasting/steel" });
 	event.remove({ id: "tfmg:industrial_blasting/steel_from_dust" });
 	event.remove({ id: "tfmg:industrial_blasting/steel_from_raw_iron" });
@@ -4645,7 +4645,7 @@ ServerEvents.recipes((event) => {
 
 	//Chemical Vat recipes
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		["create:crushed_raw_uranium", "create:crushed_raw_uranium", "create:crushed_raw_uranium", Fluid.of("kubejs:hydrochloric_acid", 1000)],
 		["2x kubejs:yellowcake_uranium_powder"]
 	)
@@ -4654,7 +4654,7 @@ ServerEvents.recipes((event) => {
 		.processingTime(200)
 		.minSize(18)
 
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		["create:crushed_raw_uranium", "create:crushed_raw_uranium", "create:crushed_raw_uranium", Fluid.of("tfmg:sulfuric_acid", 1000)],
 		["2x kubejs:yellowcake_uranium_powder"]
 	)
@@ -4663,7 +4663,7 @@ ServerEvents.recipes((event) => {
 		.processingTime(200)
 		.minSize(18)
 
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("kubejs:treated_water", 1000)],
 		[Fluid.of("kubejs:oxygen", 300), Fluid.of("tfmg:hydrogen", 600)]
 	)
@@ -4673,7 +4673,7 @@ ServerEvents.recipes((event) => {
 		.heatLevel(2)
 		.minSize(8)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("tfmg:heavy_oil", 200), Fluid.of("tfmg:hydrogen", 120)],
 		[Fluid.of("tfmg:heavy_oil", 40), ("tfmg:sulfur_dust")]
 	)
@@ -4682,7 +4682,7 @@ ServerEvents.recipes((event) => {
 		.heatLevel(4)
 		.minSize(4)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		["kubejs:fine_aluminum_powder", "kubejs:fine_nickel_powder"],
 		["2x kubejs:fine_nickel_aluminide_powder"]
 	)
@@ -4691,7 +4691,7 @@ ServerEvents.recipes((event) => {
 		.processingTime(20)
 		.minSize(9)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		["create:asurine", "minecraft:quartz", "minecraft:amethyst_shard", Fluid.of("tfmg:sulfuric_acid", 1000)],
 		["8x ae2:certus_quartz_crystal"]
 	)
@@ -4701,7 +4701,7 @@ ServerEvents.recipes((event) => {
 		.heatLevel(4)
 		.minSize(18)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		["create:asurine", "minecraft:quartz", "minecraft:amethyst_shard", Fluid.of("kubejs:hydrochloric_acid", 1000)],
 		["8x ae2:certus_quartz_crystal"]
 	)
@@ -4711,7 +4711,7 @@ ServerEvents.recipes((event) => {
 		.heatLevel(4)
 		.minSize(18)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("kubejs:polyethylene_glycol", 150)],
 		["50x ae2:matter_ball"]
 	)
@@ -4721,7 +4721,7 @@ ServerEvents.recipes((event) => {
 		.heatLevel(6)
 		.minSize(18)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("kubejs:treated_water", 100), Fluid.of("kubejs:ethylene_oxide", 300), "kubejs:sodium_hydroxide", "kubejs:sodium_hydroxide"],
 		[Fluid.of("kubejs:polyethylene_glycol", 450)]
 	)
@@ -4730,7 +4730,7 @@ ServerEvents.recipes((event) => {
 		.heatLevel(2)
 		.minSize(8)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("minecraft:water", 100), Fluid.of("kubejs:chlorine", 100), Fluid.of("tfmg:hydrogen", 100)],
 		[Fluid.of("kubejs:hydrochloric_acid", 300)]
 	)
@@ -4739,7 +4739,7 @@ ServerEvents.recipes((event) => {
 		.processingTime(80)
 		.minSize(3)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("minecraft:water", 100), Fluid.of("kubejs:fluorine", 100), Fluid.of("tfmg:hydrogen", 100)],
 		[Fluid.of("kubejs:hydrofluoric_acid", 300)]
 	)
@@ -4748,7 +4748,7 @@ ServerEvents.recipes((event) => {
 		.processingTime(80)
 		.minSize(3)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("minecraft:water", 100), Fluid.of("kubejs:hydrogen_chloride", 200)],
 		[Fluid.of("kubejs:hydrochloric_acid", 300)]
 	)
@@ -4757,7 +4757,7 @@ ServerEvents.recipes((event) => {
 		.processingTime(80)
 		.minSize(3)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("minecraft:water", 100), Fluid.of("kubejs:hydrogen_fluoride", 200)],
 		[Fluid.of("kubejs:hydrofluoric_acid", 300)]
 	)
@@ -4766,7 +4766,7 @@ ServerEvents.recipes((event) => {
 		.processingTime(80)
 		.minSize(3)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("kubejs:salt_water", 1000)],
 		[Fluid.of("kubejs:chlorine", 400), Fluid.of("tfmg:hydrogen", 200), "3x kubejs:sodium_hydroxide"]
 	)
@@ -4775,7 +4775,7 @@ ServerEvents.recipes((event) => {
 		.processingTime(80)
 		.minSize(9)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("tfmg:carbon_dioxide", 300), Fluid.of("tfmg:hydrogen", 200), "create:copper_sheet"],
 		[Fluid.of("kubejs:oxygen", 200), Fluid.of("tfmg:ethylene", 300), "create:copper_sheet"]
 	)
@@ -4784,7 +4784,7 @@ ServerEvents.recipes((event) => {
 		.processingTime(80)
 		.minSize(8)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("kubejs:oxygen", 200), Fluid.of("tfmg:ethylene", 300), "kubejs:aluminum_silver_catalyst"],
 		[Fluid.of("kubejs:ethylene_oxide", 500), "kubejs:aluminum_silver_catalyst"]
 	)
@@ -4793,7 +4793,7 @@ ServerEvents.recipes((event) => {
 		.heatLevel(2)
 		.minSize(8)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		["kubejs:brine_salt"],
 		["kubejs:synthetic_lithium_powder"]
 	)
@@ -4802,7 +4802,7 @@ ServerEvents.recipes((event) => {
 		.processingTime(80)
 		.minSize(4)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		["kubejs:synthetic_lithium_powder"],
 		[Fluid.of("kubejs:synthetic_lithium_solution", 7)]
 	)
@@ -4812,7 +4812,7 @@ ServerEvents.recipes((event) => {
 		.minSize(9)
 		.heatLevel(6)
 
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		["kubejs:sodium_hydroxide", "kubejs:sodium_hydroxide", "kubejs:sodium_hydroxide"],
 		[Fluid.of("kubejs:molten_sodium", 144), Fluid.of("kubejs:oxygen", 100), Fluid.of("tfmg:hydrogen", 100)]
 	)
@@ -4822,7 +4822,7 @@ ServerEvents.recipes((event) => {
 		.minSize(8)
 		.heatLevel(3)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		["kubejs:sodium", "tfmg:lead_ingot"],
 		[Fluid.of("kubejs:molten_sodium_lead_alloy", 288)]
 	)
@@ -4832,7 +4832,7 @@ ServerEvents.recipes((event) => {
 		.minSize(8)
 		.heatLevel(4)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("kubejs:molten_sodium", 144), Fluid.of("kubejs:molten_lead", 144)],
 		[Fluid.of("kubejs:molten_sodium_lead_alloy", 288)]
 	)
@@ -4842,7 +4842,7 @@ ServerEvents.recipes((event) => {
 		.minSize(8)
 		.heatLevel(4)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("kubejs:chlorine", 100), Fluid.of("tfmg:hydrogen", 100)],
 		[Fluid.of("kubejs:hydrogen_chloride", 200)]
 	)
@@ -4852,7 +4852,7 @@ ServerEvents.recipes((event) => {
 		.minSize(3)
 		.heatLevel(2)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("kubejs:hydrogen_chloride", 100), Fluid.of("tfmg:ethylene", 100), Fluid.of("kubejs:chlorine", 50), "tfmg:aluminum_sheet"],
 		[Fluid.of("kubejs:ethyl_chloride", 200), "tfmg:aluminum_sheet"]
 	)
@@ -4861,7 +4861,7 @@ ServerEvents.recipes((event) => {
 		.minSize(8)
 		.heatLevel(2)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		["kubejs:sodium_lead_alloy", "kubejs:sodium_lead_alloy", "kubejs:sodium_lead_alloy", "kubejs:sodium_lead_alloy", Fluid.of("kubejs:ethyl_chloride", 400)],
 		[Fluid.of("kubejs:tetraethyllead", 250), Fluid.of("kubejs:molten_sodium", 288), Fluid.of("kubejs:chlorine", 200), Fluid.of("kubejs:molten_lead", 216)]
 	)
@@ -4870,7 +4870,7 @@ ServerEvents.recipes((event) => {
 		.minSize(8)
 		.heatLevel(2)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("kubejs:molten_sodium_lead_alloy", 576), Fluid.of("kubejs:ethyl_chloride", 400)],
 		[Fluid.of("kubejs:tetraethyllead", 250), Fluid.of("kubejs:molten_sodium", 288), Fluid.of("kubejs:chlorine", 200), Fluid.of("kubejs:molten_lead", 216)]
 	)
@@ -4880,7 +4880,7 @@ ServerEvents.recipes((event) => {
 		.heatLevel(2)
 
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("tfmg:gasoline", 100), Fluid.of("kubejs:tetraethyllead", 15)],
 		[Fluid.of("kubejs:single_additive_fuel", 115)]
 	)
@@ -4890,7 +4890,7 @@ ServerEvents.recipes((event) => {
 		.minSize(12)
 		.heatLevel(2)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("tfmg:kerosene", 100), Fluid.of("kubejs:tetraethyllead", 30)],
 		[Fluid.of("kubejs:double_additive_stage_1", 130)]
 	)
@@ -4900,7 +4900,7 @@ ServerEvents.recipes((event) => {
 		.minSize(12)
 		.heatLevel(2)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("tfmg:naphtha", 100), Fluid.of("kubejs:tetraethyllead", 45)],
 		[Fluid.of("kubejs:triple_additive_stage_1", 145)]
 	)
@@ -4910,7 +4910,7 @@ ServerEvents.recipes((event) => {
 		.minSize(12)
 		.heatLevel(2)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("kubejs:double_additive_stage_1", 100), Fluid.of("tfmg:cooling_fluid", 15)],
 		[Fluid.of("kubejs:double_additive_fuel", 115)]
 	)
@@ -4920,7 +4920,7 @@ ServerEvents.recipes((event) => {
 		.minSize(16)
 		.heatLevel(4)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("kubejs:triple_additive_stage_1", 100), Fluid.of("tfmg:cooling_fluid", 30)],
 		[Fluid.of("kubejs:triple_additive_stage_2", 130)]
 	)
@@ -4930,7 +4930,7 @@ ServerEvents.recipes((event) => {
 		.minSize(16)
 		.heatLevel(4)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("kubejs:triple_additive_stage_2", 100), Fluid.of("kubejs:oxygen", 15)],
 		[Fluid.of("kubejs:triple_additive_fuel", 115)]
 	)
@@ -4940,7 +4940,7 @@ ServerEvents.recipes((event) => {
 		.minSize(20)
 		.heatLevel(8)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		["minecraft:coarse_dirt"],
 		[CreateItem.of("minecraft:dirt", 0.9), CreateItem.of("minecraft:gravel", 0.1)]
 	)
@@ -4949,7 +4949,7 @@ ServerEvents.recipes((event) => {
 		.machines("tfmg:centrifuge")
 		.minSize(9)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("tfmg:naphtha", 500), Fluid.of("kubejs:treated_water", 250)],
 		[Fluid.of("tfmg:propylene", 250), Fluid.of("tfmg:ethylene", 250), Fluid.of("kubejs:waste_water", 25)]
 	)
@@ -4959,7 +4959,7 @@ ServerEvents.recipes((event) => {
 		.minSize(4)
 		.heatLevel(3)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		["minecraft:coal", "minecraft:coal", "minecraft:coal", "kubejs:sodium_hydroxide", Fluid.of("kubejs:treated_water", 100)],
 		["3x kubejs:welsh_coal", CreateItem.of("tfmg:sulfur_dust", 0.2)]
 	)
@@ -4968,7 +4968,7 @@ ServerEvents.recipes((event) => {
 		.machines("tfmg:mixing")
 		.minSize(4)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		["minecraft:tuff", Fluid.of("kubejs:hydrochloric_acid", 100)],
 		[Fluid.of("kubejs:tuff_mineral_slurry", 500)]
 	)
@@ -4978,7 +4978,7 @@ ServerEvents.recipes((event) => {
 		.minSize(9)
 		.heatLevel(6)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		["biomesoplenty:flesh", Fluid.of("biomesoplenty:blood", 200), Fluid.of("minecraft:water", 50)],
 		["2x biomesoplenty:porous_flesh", Fluid.of("biomesoplenty:blood", 200)]
 	)
@@ -4987,7 +4987,7 @@ ServerEvents.recipes((event) => {
 		.minSize(8)
 		.heatLevel(2)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		["biomesoplenty:porous_flesh", "biomesoplenty:porous_flesh", "createaddition:biomass", "createaddition:biomass"],
 		[Fluid.of("biomesoplenty:blood", 100), "2x biomesoplenty:flesh"]
 	)
@@ -4996,7 +4996,7 @@ ServerEvents.recipes((event) => {
 		.minSize(8)
 		.heatLevel(2)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		["kubejs:advanced_coated_circuit_board", Fluid.of("kubejs:hydrochloric_acid", 250)],
 		["kubejs:advanced_etched_circuit_board"]
 	)
@@ -5004,7 +5004,7 @@ ServerEvents.recipes((event) => {
 		.processingTime(80)
 		.minSize(9)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		["kubejs:coated_motherboard", Fluid.of("kubejs:hydrochloric_acid", 250)],
 		["kubejs:etched_motherboard"]
 	)
@@ -5012,7 +5012,7 @@ ServerEvents.recipes((event) => {
 		.processingTime(160)
 		.minSize(9)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		["tfmg:bauxite_powder", "tfmg:bauxite_powder", "kubejs:sodium_hydroxide", Fluid.of("kubejs:hydrochloric_acid", 250)],
 		[Fluid.of("kubejs:alumina_solution", 250), Fluid.of("kubejs:molten_sodium", 18)]
 	)
@@ -5022,7 +5022,7 @@ ServerEvents.recipes((event) => {
 		.heatLevel(4)
 		.machines("tfmg:mixing")
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("kubejs:alumina_solution", 250)],
 		[Fluid.of("kubejs:molten_aluminum", 144), Fluid.of("tfmg:molten_slag", 72), Fluid.of("kubejs:oxygen", 20)]
 	)
@@ -5032,7 +5032,7 @@ ServerEvents.recipes((event) => {
 		.heatLevel(10)
 		.machines("2x tfmg:electrode")
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("kubejs:salt_water", 1000)],
 		["4x kubejs:brine_salt"]
 	)
@@ -5042,7 +5042,7 @@ ServerEvents.recipes((event) => {
 		.heatLevel(8)
 		.machines("tfmg:centrifuge")
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("tfmg:molten_plastic", 175), Fluid.of("kubejs:polyethylene_glycol", 25)],
 		[Fluid.of("kubejs:improved_molten_plastic", 200)]
 	)
@@ -5054,7 +5054,7 @@ ServerEvents.recipes((event) => {
 
 	//Uranium Processing
 	
-event.recipes.tfmg.vat_machine_recipe(
+event.recipes.tfmg.vat(
 		[Fluid.of("kubejs:salt_water", 1000)],
 		[Fluid.of("kubejs:oxygen", 400), Fluid.of("tfmg:hydrogen", 200), "3x kubejs:potassium_chloride"]
 	)
@@ -5063,7 +5063,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.minSize(18)
 		.heatLevel(9)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		["kubejs:potassium_chloride", "kubejs:potassium_chloride", Fluid.of("kubejs:treated_water", 150)],
 		[Fluid.of("kubejs:chlorine", 50), Fluid.of("kubejs:hydrogen_chloride", 100), "2x kubejs:potassium_hydroxide"]
 	)
@@ -5072,7 +5072,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.minSize(12)
 		.machines("2x tfmg:electrode")
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("tfmg:carbon_dioxide", 50), "kubejs:potassium_hydroxide"],
 		[Fluid.of("minecraft:water", 25), "2x kubejs:potassium_carbonate"]
 	)
@@ -5081,7 +5081,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.minSize(12)
 		.heatLevel(2)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("kubejs:hydrofluoric_acid", 500), "kubejs:potassium_carbonate", "kubejs:potassium_carbonate"],
 		[Fluid.of("kubejs:hydrogen_fluoride", 200), Fluid.of("tfmg:carbon_dioxide", 50), "2x kubejs:potassium_fluoride"]
 	)
@@ -5091,7 +5091,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.heatLevel(4)
 		.machines("tfmg:mixing")
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("kubejs:hydrogen_fluoride", 400), "kubejs:potassium_fluoride", "kubejs:potassium_fluoride"],
 		[Fluid.of("tfmg:hydrogen", 200), Fluid.of("kubejs:fluorine", 400), "kubejs:potassium_fluoride"]
 	)
@@ -5101,7 +5101,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.heatLevel(4)
 		.machines("2x tfmg:electrode")
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		["kubejs:yellowcake_uranium_powder", Fluid.of("kubejs:fluorine", 100)],
 		[Fluid.of("kubejs:uranium_hexafluoride", 490), Fluid.of("kubejs:enriched_uranium_hexafluoride", 10)]
 	)
@@ -5110,7 +5110,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.minSize(18)
 		.machines("tfmg:mixing")
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("kubejs:uranium_hexafluoride", 2), Fluid.of("kubejs:enriched_uranium_hexafluoride", 38)],
 		[Fluid.of("kubejs:enriched_uranium_hexafluoride", 40)]
 	)
@@ -5119,7 +5119,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.minSize(5)
 		.machines("tfmg:centrifuge")
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("kubejs:treated_steam", 200), Fluid.of("kubejs:enriched_uranium_hexafluoride", 100)],
 		[Fluid.of("kubejs:hydrogen_fluoride", 100), "kubejs:uranium_dioxide"]
 	)
@@ -5128,7 +5128,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.minSize(9)
 		.heatLevel(9)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("tfmg:sulfuric_acid", 700), "kubejs:calcium_fluoride", "kubejs:calcium_fluoride", "kubejs:calcium_fluoride"],
 		[Fluid.of("kubejs:hydrogen_fluoride", 400), Fluid.of("kubejs:oxygen", 400), CreateItem.of("tfmg:sulfur_dust", 0.5), CreateItem.of("natures_spirit:calcite_shard", 0.5), CreateItem.of("natures_spirit:calcite_shard", 0.25)]
 	)
@@ -5138,7 +5138,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.heatLevel(4)
 		.machines("tfmg:mixing")
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		["minecraft:calcite", "minecraft:calcite", "minecraft:calcite", "minecraft:calcite", Fluid.of("kubejs:hydrochloric_acid", 1000)],
 		[Fluid.of("tfmg:carbon_dioxide", 200), "3x kubejs:calcium_fluoride", CreateItem.of("natures_spirit:calcite_shard", 0.25)]
 	)
@@ -5149,7 +5149,7 @@ event.recipes.tfmg.vat_machine_recipe(
 
 	//Advanced Crude Oil Processing
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("tfmg:crude_oil", 1000)],
 		[Fluid.of("kubejs:superheated_crude_oil", 1000)]
 	)
@@ -5158,7 +5158,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.minSize(9)
 		.heatLevel(18)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("kubejs:treated_water", 300), Fluid.of("kubejs:superheated_crude_oil", 400)],
 		[Fluid.of("kubejs:crude_oil_emulsion", 700)]
 	)
@@ -5167,7 +5167,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.minSize(4)
 		.machines("tfmg:mixing")
 	
-event.recipes.tfmg.vat_machine_recipe(
+event.recipes.tfmg.vat(
 		[Fluid.of("kubejs:crude_oil_emulsion", 300)],
 		[Fluid.of("kubejs:treated_crude_oil", 280), Fluid.of("kubejs:waste_water", 20)]
 	)
@@ -5176,7 +5176,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.minSize(8)
 		.machines("2x tfmg:electrode")
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("minecraft:water", 100)],
 		[Fluid.of("kubejs:treated_water", 95), Fluid.of("kubejs:mineral_sludge", 5)]
 	)
@@ -5185,7 +5185,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.minSize(3)
 		.machines("tfmg:centrifuge")
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("kubejs:waste_water", 100)],
 		[Fluid.of("kubejs:treated_water", 95), Fluid.of("kubejs:residual_fuel_oil", 5)]
 	)
@@ -5194,7 +5194,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.minSize(3)
 		.machines("tfmg:centrifuge")
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("kubejs:mineral_sludge", 100), "minecraft:tuff"],
 		[Fluid.of("kubejs:treated_water", 95), Fluid.of("kubejs:tuff_mineral_slurry", 5), "minecraft:tuff"]
 	)
@@ -5203,7 +5203,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.minSize(3)
 		.machines("tfmg:centrifuge")
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("kubejs:residual_fuel_oil", 115), Fluid.of("tfmg:naphtha", 5)],
 		[Fluid.of("tfmg:heavy_oil", 120)]
 	)
@@ -5213,7 +5213,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.machines("tfmg:mixing")
 		.heatLevel(1)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("kubejs:residual_fuel_oil", 110), Fluid.of("tfmg:kerosene", 10)],
 		[Fluid.of("tfmg:heavy_oil", 120)]
 	)
@@ -5223,7 +5223,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.machines("tfmg:mixing")
 		.heatLevel(1)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("tfmg:lpg", 200)],
 		[Fluid.of("tfmg:propane", 100), Fluid.of("tfmg:butane", 100)]
 	)
@@ -5233,7 +5233,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.machines("tfmg:centrifuge")
 		.heatLevel(2)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("tfmg:propane", 100), Fluid.of("tfmg:butane", 100)],
 		[Fluid.of("tfmg:lpg", 200)]
 	)
@@ -5243,7 +5243,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.machines("tfmg:mixing")
 		.heatLevel(2)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("tfmg:propane", 110), "create:golden_sheet"],
 		[Fluid.of("tfmg:hydrogen", 20), Fluid.of("tfmg:propylene", 90), "create:golden_sheet"]
 	)
@@ -5255,7 +5255,7 @@ event.recipes.tfmg.vat_machine_recipe(
 
 	//AE2
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("kubejs:treated_water", 100), "ae2:certus_quartz_dust", "kubejs:quartz_plate"],
 		["kubejs:certus_quartz_plate"]
 	)
@@ -5265,7 +5265,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.machines("2x tfmg:electrode")
 		.heatLevel(2)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("kubejs:treated_water", 100), "ae2:fluix_dust", "kubejs:charged_certus_quartz_plate"],
 		["kubejs:fluix_crystal_plate"]
 	)
@@ -5275,7 +5275,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.machines("2x tfmg:electrode")
 		.heatLevel(3)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("kubejs:treated_water", 100), "ae2:fluix_dust", "minecraft:ender_pearl"],
 		["ae2:fluix_pearl"]
 	)
@@ -5285,7 +5285,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.machines("2x tfmg:electrode")
 		.heatLevel(3)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		["minecraft:redstone", "ae2:charged_certus_quartz_crystal", "createaddition:electrum_ingot"],
 		["ae2:fluix_crystal"]
 	)
@@ -5295,7 +5295,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.machines("2x tfmg:electrode")
 		.heatLevel(3)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("kubejs:treated_water", 100), "minecraft:redstone", "createaddition:electrum_sheet"],
 		["kubejs:redstone_coated_plate"]
 	)
@@ -5305,7 +5305,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.machines("2x tfmg:electrode")
 		.heatLevel(2)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("kubejs:treated_water", 100), "ae2:ender_dust", "createaddition:electrum_sheet"],
 		["kubejs:ender_coated_plate"]
 	)
@@ -5315,7 +5315,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.machines("2x tfmg:electrode")
 		.heatLevel(2)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("kubejs:treated_water", 100), "ae2:fluix_dust", "ae2:quartz_fiber", "ae2:quartz_fiber"],
 		["2x ae2:fluix_glass_cable"]
 	)
@@ -5325,7 +5325,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.machines("2x tfmg:electrode")
 		.heatLevel(3)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("kubejs:treated_water", 100), "minecraft:redstone", "minecraft:glowstone_dust", "ae2:fluix_covered_cable", "ae2:fluix_covered_cable"],
 		["2x ae2:fluix_smart_cable"]
 	)
@@ -5335,7 +5335,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.machines("2x tfmg:electrode")
 		.heatLevel(3)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("kubejs:treated_water", 100), "minecraft:redstone", "minecraft:glowstone_dust", "ae2:fluix_covered_dense_cable", "ae2:fluix_covered_dense_cable"],
 		["2x ae2:fluix_smart_dense_cable"]
 	)
@@ -5345,7 +5345,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.machines("2x tfmg:electrode")
 		.heatLevel(3)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("tfmg:sulfuric_acid", 100), "tfmg:coal_coke_block"],
 		[Fluid.of("kubejs:condensed_carbon_mixture", 500)]
 	)
@@ -5355,7 +5355,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.machines("tfmg:centrifuge")
 		.heatLevel(6)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("tfmg:sulfuric_acid", 100), "tfmg:coal_coke_block"],
 		[Fluid.of("kubejs:condensed_carbon_mixture", 500)]
 	)
@@ -5365,7 +5365,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.machines("tfmg:centrifuge")
 		.heatLevel(6)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("kubejs:treated_water", 100), "ae2:certus_quartz_dust", "minecraft:glass"],
 		["ae2:quartz_glass"]
 	)
@@ -5375,7 +5375,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.machines("2x tfmg:electrode")
 		.heatLevel(14)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		["create:pulp", "create:pulp", "kubejs:sodium_sulfate", "kubejs:plant_fibre"],
 		[Fluid.of("kubejs:synthetic_sponge_mixture", 576)]
 	)
@@ -5432,7 +5432,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		],
 	});
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("minecraft:water", 1000), "kubejs:ceramic_filter"],
 		[Fluid.of("kubejs:microplastics_solution", 1), Fluid.of("kubejs:treated_water", 500), "kubejs:ceramic_filter"]
 	)
@@ -5442,7 +5442,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.machines("tfmg:centrifuge")
 		.heatLevel(4)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		["minecraft:phantom_membrane"],
 		[Fluid.of("kubejs:molten_membrane", 144)]
 	)
@@ -5452,7 +5452,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.machines("tfmg:centrifuge")
 		.heatLevel(2)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("kubejs:microplastics_solution", 1000)],
 		[Fluid.of("tfmg:molten_plastic", 1), Fluid.of("kubejs:waste_steam", 500)]
 	)
@@ -5461,7 +5461,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.minSize(3)
 		.heatLevel(2)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("kubejs:chlorine", 500), Fluid.of("kubejs:oxygen", 500), Fluid.of("kubejs:molten_sodium", 144)],
 		[Fluid.of("create_dragons_plus:arts_and_crafts_bleached_dye", 1000)]
 	)
@@ -5471,7 +5471,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.heatLevel(2)
 		.machines("tfmg:mixing")
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("kubejs:chlorine", 500), Fluid.of("kubejs:oxygen", 500), "kubejs:sodium"],
 		[Fluid.of("create_dragons_plus:arts_and_crafts_bleached_dye", 1000)]
 	)
@@ -5481,7 +5481,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.heatLevel(2)
 		.machines("tfmg:mixing")
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("kubejs:treated_water", 500)],
 		[Fluid.of("kubejs:waste_steam", 1000)]
 	)
@@ -5490,7 +5490,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.minSize(4)
 		.heatLevel(4)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("minecraft:water", 500)],
 		[Fluid.of("kubejs:waste_steam", 1000)]
 	)
@@ -5499,7 +5499,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.minSize(4)
 		.heatLevel(4)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("kubejs:mineral_sludge", 100)],
 		[Fluid.of("kubejs:waste_steam", 100), CreateItem.of("tfmg:slag", 0.0025)]
 	)
@@ -5508,7 +5508,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.minSize(4)
 		.heatLevel(4)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("kubejs:waste_water", 100)],
 		[Fluid.of("kubejs:waste_steam", 95), Fluid.of("kubejs:residual_fuel_oil", 5)]
 	)
@@ -5517,7 +5517,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.minSize(4)
 		.heatLevel(4)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("kubejs:treated_water", 600), Fluid.of("kubejs:ethanol", 400)],
 		[Fluid.of("brewinandchewin:vodka", 1000)]
 	)
@@ -5526,7 +5526,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.minSize(4)
 		.machines("tfmg:mixing")
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("tfmg:ethylene", 300), Fluid.of("kubejs:treated_steam", 150)],
 		[Fluid.of("kubejs:ethanol", 450)]
 	)
@@ -5535,7 +5535,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.minSize(4)
 		.machines("tfmg:mixing")
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		[Fluid.of("kubejs:waste_steam", 1000)],
 		[Fluid.of("kubejs:treated_steam", 900), Fluid.of("kubejs:waste_steam", 100)]
 	)
@@ -5808,7 +5808,7 @@ event.recipes.tfmg.vat_machine_recipe(
 	];
 	
 	for (const type of chemicalvatblastingoretypeCreate) {
-		event.recipes.tfmg.vat_machine_recipe(
+		event.recipes.tfmg.vat(
 			[`create:crushed_raw_${type}`],
 			[Fluid.of(`kubejs:molten_${type}`, 360), Fluid.of("tfmg:molten_slag", 288)]
 		)
@@ -5818,7 +5818,7 @@ event.recipes.tfmg.vat_machine_recipe(
 			.machines("3x tfmg:graphite_electrode")
 	}
 
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		["kubejs:crushed_raw_silver"],
 		[Fluid.of("kubejs:molten_silver", 360), Fluid.of("tfmg:molten_slag", 288)]
 	)
@@ -5827,7 +5827,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.minSize(27)
 		.machines("3x tfmg:graphite_electrode")
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		["tfmg:crushed_raw_lithium"],
 		[Fluid.of("kubejs:molten_lithium", 360), Fluid.of("tfmg:molten_slag", 288)]
 	)
@@ -5836,7 +5836,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.minSize(27)
 		.machines("3x tfmg:graphite_electrode")
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		["kubejs:steel_blast_mixture", "tfmg:coal_coke_dust"],
 		[Fluid.of("tfmg:molten_steel", 216), Fluid.of("tfmg:molten_slag", 144)]
 	)
@@ -5845,7 +5845,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.minSize(27)
 		.machines("3x tfmg:graphite_electrode")
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		["minecraft:netherite_scrap", "minecraft:gold_ingot"],
 		[Fluid.of("kubejs:molten_netherite", 72), Fluid.of("tfmg:molten_slag", 216)]
 	)
@@ -5854,7 +5854,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.minSize(27)
 		.machines("3x tfmg:graphite_electrode")
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		["minecraft:netherite_scrap", Fluid.of("kubejs:molten_gold", 144)],
 		[Fluid.of("kubejs:molten_netherite", 72), Fluid.of("tfmg:molten_slag", 216)]
 	)
@@ -5863,7 +5863,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.minSize(27)
 		.machines("3x tfmg:graphite_electrode")
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		["kubejs:fine_nickel_aluminide_powder"],
 		["kubejs:nickel_aluminide_ingot"]
 	)
@@ -5872,7 +5872,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.minSize(18)
 		.machines("3x tfmg:graphite_electrode")
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		["tfmg:silicon_ingot", "ae2:certus_quartz_dust"],
 		["ae2:silicon"]
 	)
@@ -5881,7 +5881,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.minSize(18)
 		.machines("3x tfmg:graphite_electrode")
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		["kubejs:quartz_powder"],
 		[Fluid.of("tfmg:liquid_silicon", 60)]
 	)
@@ -5890,7 +5890,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.minSize(18)
 		.machines("3x tfmg:graphite_electrode")
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		["create:iron_sheet", Fluid.of("kubejs:tuff_mineral_slurry", 1000)],
 		[Fluid.of("tfmg:molten_slag", 424), Fluid.of("kubejs:molten_iron", 576), "create:iron_sheet"]
 	)
@@ -5900,7 +5900,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.machines("tfmg:centrifuge")
 		.heatLevel(18)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		["tfmg:nickel_sheet", Fluid.of("kubejs:tuff_mineral_slurry", 1000)],
 		[Fluid.of("tfmg:molten_slag", 481.6), Fluid.of("kubejs:molten_nickel", 518.4), "tfmg:nickel_sheet"]
 	)
@@ -5910,7 +5910,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.machines("tfmg:centrifuge")
 		.heatLevel(18)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		["createdeco:zinc_sheet", Fluid.of("kubejs:tuff_mineral_slurry", 1000)],
 		[Fluid.of("tfmg:molten_slag", 596.8), Fluid.of("kubejs:molten_zinc", 403.2), "createdeco:zinc_sheet"]
 	)
@@ -5920,7 +5920,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.machines("tfmg:centrifuge")
 		.heatLevel(18)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		["create:copper_sheet", Fluid.of("kubejs:tuff_mineral_slurry", 1000)],
 		[Fluid.of("tfmg:molten_slag", 654.4), Fluid.of("kubejs:molten_copper", 345.6), "create:copper_sheet"]
 	)
@@ -5930,7 +5930,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.machines("tfmg:centrifuge")
 		.heatLevel(18)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		["tfmg:lead_sheet", Fluid.of("kubejs:tuff_mineral_slurry", 1000)],
 		[Fluid.of("tfmg:molten_slag", 827.2), Fluid.of("kubejs:molten_lead", 172.8), "tfmg:lead_sheet"]
 	)
@@ -5940,7 +5940,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.machines("tfmg:centrifuge")
 		.heatLevel(18)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		["kubejs:silver_sheet", Fluid.of("kubejs:tuff_mineral_slurry", 1000)],
 		[Fluid.of("tfmg:molten_slag", 913.6), Fluid.of("kubejs:molten_silver", 86.4), "kubejs:silver_sheet"]
 	)
@@ -5950,7 +5950,7 @@ event.recipes.tfmg.vat_machine_recipe(
 		.machines("tfmg:centrifuge")
 		.heatLevel(18)
 	
-	event.recipes.tfmg.vat_machine_recipe(
+	event.recipes.tfmg.vat(
 		["create:golden_sheet", Fluid.of("kubejs:tuff_mineral_slurry", 1000)],
 		[Fluid.of("tfmg:molten_slag", 942.4), Fluid.of("kubejs:molten_gold", 57.6), "create:golden_sheet"]
 	)
@@ -5989,19 +5989,19 @@ event.recipes.tfmg.vat_machine_recipe(
 	const castingottypeMinecraft = ["iron", "gold", "copper", "netherite"];
 	
 	for (const type of castingottypeMinecraft) {
-		event.recipes.tfmg.casting(Fluid.of(`kubejs:molten_${type}`, 144), `minecraft:${type}_ingot`, 80)
+		event.recipes.tfmg.casting(Fluid.of(`kubejs:molten_${type}`, 90), `minecraft:${type}_ingot`, 80)
 	}
 
 	const castingottypeCreate = ["zinc", "brass"];
 	
 	for (const type of castingottypeCreate) {
-		event.recipes.tfmg.casting(Fluid.of(`kubejs:molten_${type}`, 144), `create:${type}_ingot`, 80)
+		event.recipes.tfmg.casting(Fluid.of(`kubejs:molten_${type}`, 90), `create:${type}_ingot`, 80)
 	}
 
 	const castingottypeCreateAddition = ["electrum"];
 	
 	for (const type of castingottypeCreateAddition) {
-		event.recipes.tfmg.casting(Fluid.of(`kubejs:molten_${type}`, 144), `createaddition:${type}_ingot`, 80)
+		event.recipes.tfmg.casting(Fluid.of(`kubejs:molten_${type}`, 90), `createaddition:${type}_ingot`, 80)
 	}
 
 	const castingottypeTFMG = [
@@ -6013,28 +6013,28 @@ event.recipes.tfmg.vat_machine_recipe(
 	];
 	
 	for (const type of castingottypeTFMG) {
-		event.recipes.tfmg.casting(Fluid.of(`kubejs:molten_${type}`, 144), `tfmg:${type}_ingot`, 80)
+		event.recipes.tfmg.casting(Fluid.of(`kubejs:molten_${type}`, 90), `tfmg:${type}_ingot`, 80)
 	}
 
 	const castingottypeKubeJS = ["silver"];
 	
 	for (const type of castingottypeKubeJS) {
-		event.recipes.tfmg.casting(Fluid.of(`kubejs:molten_${type}`, 144), `kubejs:${type}_ingot`, 80)
+		event.recipes.tfmg.casting(Fluid.of(`kubejs:molten_${type}`, 90), `kubejs:${type}_ingot`, 80)
 	}
 	
-	event.recipes.tfmg.casting(Fluid.of("kubejs:synthetic_lithium_solution", 144), "tfmg:lithium_ingot", 80)
+	event.recipes.tfmg.casting(Fluid.of("kubejs:synthetic_lithium_solution", 90), "tfmg:lithium_ingot", 80)
 	
-	event.recipes.tfmg.casting(Fluid.of("kubejs:molten_sodium_lead_alloy", 144), "kubejs:sodium_lead_alloy", 80)
+	event.recipes.tfmg.casting(Fluid.of("kubejs:molten_sodium_lead_alloy", 90), "kubejs:sodium_lead_alloy", 80)
 	
-	event.recipes.tfmg.casting(Fluid.of("kubejs:molten_sodium", 144), "kubejs:sodium", 80)
+	event.recipes.tfmg.casting(Fluid.of("kubejs:molten_sodium", 90), "kubejs:sodium", 80)
 	
-	event.recipes.tfmg.casting(Fluid.of("kubejs:improved_molten_plastic", 144), "tfmg:plastic_sheet", 200)
+	event.recipes.tfmg.casting(Fluid.of("kubejs:improved_molten_plastic", 90), "tfmg:plastic_sheet", 200)
 	
-	event.recipes.tfmg.casting(Fluid.of("kubejs:condensed_carbon_mixture", 144), "tfmg:graphite_electrode", 200)
+	event.recipes.tfmg.casting(Fluid.of("kubejs:condensed_carbon_mixture", 90), "tfmg:graphite_electrode", 200)
 	
-	event.recipes.tfmg.casting(Fluid.of("kubejs:synthetic_sponge_mixture", 144), "minecraft:sponge", 100)
+	event.recipes.tfmg.casting(Fluid.of("kubejs:synthetic_sponge_mixture", 90), "minecraft:sponge", 100)
 	
-	event.recipes.tfmg.casting(Fluid.of("kubejs:molten_membrane", 144), "minecraft:barrier", 100)
+	event.recipes.tfmg.casting(Fluid.of("kubejs:molten_membrane", 90), "minecraft:barrier", 100)
 
 	//Liquid Burning (CreateAddition)
 

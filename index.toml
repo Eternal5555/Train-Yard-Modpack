@@ -138,7 +138,7 @@ hash = "59da1a25472485880a33644782ff04db3481fbfbb2ef1504df27fe2c5aef251c"
 
 [[files]]
 file = "config/crash_assistant/modlist.json"
-hash = "91010c024e6c9778adf8bc0f7a2b61bc30b6f218ba0f6c7a967a9a6ee003f36a"
+hash = "8be7449f2ffcdb8e56a70ea22db552f2e6ffa1fd5a0bf3b2131bfcb64457807a"
 
 [[files]]
 file = "config/crash_assistant/problematic_mods_config.json"
@@ -298,7 +298,7 @@ hash = "b160bd8a1ee2b184a760768535b7bdb60f321140296763d4e5de0148dbdbd3f1"
 
 [[files]]
 file = "config/fancymenu/customization/ty_title_screen.txt"
-hash = "2705372c00ce26db106c46dcae432b7d4bc245bb9d0a18eb660dd59d4678dd6b"
+hash = "326d9ce6ce1e79cb0f6d2460bce5fc86cd5fb5b7ed5f484d6ebd013113dab638"
 
 [[files]]
 file = "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget"
@@ -458,7 +458,7 @@ hash = "bf21784f00c7304d8595dae7e5bbb62ea29342e7e92f60e7b2ca31f2cdd1aa48"
 
 [[files]]
 file = "config/maplink/general.json5"
-hash = "5609f7afe7304dd572a71db4c08bebceb7f4dbd052fa738f4185491026415cf3"
+hash = "14c16ccf765a04dabe523d348a84f67381d44249df65e96d0a19087df60331e3"
 
 [[files]]
 file = "config/modernfix-common.toml"
@@ -1898,7 +1898,7 @@ hash = "b5716b6b3d92e6bdca3df4b8372cdd914cd4b1f0a30e8be1482f71174b4a3ee5"
 
 [[files]]
 file = "kubejs/server_scripts/recipies.js"
-hash = "43fa9b3b290706466b6cbbca473599a5aba794925b455af135e0446cc31510c9"
+hash = "ff52b8dc6c194f8f944835e7173ec14e031142783c23cb75cd05d4d63d9e0c33"
 
 [[files]]
 file = "kubejs/server_scripts/tags.js"
@@ -2589,7 +2589,7 @@ metafile = true
 
 [[files]]
 file = "mods/kubejs-tfmg.pw.toml"
-hash = "907c68e4fd3f3f2c0dde592306b8b795bf44fd9dbcc65dc493880f23fba28a24"
+hash = "4ab9270636280e1ab17d9500660b1ccaf3dac913758541d43681c8d0b4423259"
 metafile = true
 
 [[files]]
@@ -2694,7 +2694,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "b14b3d7f88512f23bccca8e2f133e52e84307679b6eba4e818ce13e8f87e503d"
+hash = "bfd585d193a73549fd3276833f477a2405a2da45c8764f9ca38c6d3bc65a6b79"
 metafile = true
 
 [[files]]
@@ -2785,6 +2785,11 @@ metafile = true
 [[files]]
 file = "mods/platform.pw.toml"
 hash = "3c65a8f21aaef8027725c78919c9df619487cff48e9a3b46c05bf301ad451ca7"
+metafile = true
+
+[[files]]
+file = "mods/player-animation-library.pw.toml"
+hash = "652ffdf99802d5de1dbf8a82c2d86dc95fe56cf8d6fd51642feb7a17d21e4e3a"
 metafile = true
 
 [[files]]
@@ -2898,11 +2903,6 @@ hash = "51360d5511c94affc4ba91372b0f01e8bdfd9882effc7e04c67ed01a6c6742b8"
 metafile = true
 
 [[files]]
-file = "mods/sitting+.pw.toml"
-hash = "6849cbe791205308a6cb7e6d06172dca663446f7c6573ee2ce10f537aef9f16a"
-metafile = true
-
-[[files]]
 file = "mods/smooth-chunk-save.pw.toml"
 hash = "ff6934dbf3203c63dbdab3b2b3a89e82c047ad22db63d8511d737a489aac743c"
 metafile = true
@@ -2978,13 +2978,18 @@ hash = "46c7d8159ca4cbe1f87a1c30677cec9d4a9bcbdb3aae24dc957b081fb80eb3ae"
 metafile = true
 
 [[files]]
+file = "mods/tas.pw.toml"
+hash = "3fd1f7d9ecb7404188cf4d29ca745eddd72e1711e0c8775700c8b6842d2e25ed"
+metafile = true
+
+[[files]]
 file = "mods/terrablender.pw.toml"
 hash = "15962183bec2468058c70e87aa32e902a08489b0f86741088cdc9aa958ba4931"
 metafile = true
 
 [[files]]
 file = "mods/tfmg-community-edition.pw.toml"
-hash = "aef8922d29952bc613515e87e2baeee1e047b9ad7604df26dd257fe112215657"
+hash = "af4ae1e5cb9f0bd5da10888fd605b5829bc57d426fa3276730c12a881bf0a287"
 metafile = true
 
 [[files]]
@@ -3039,7 +3044,7 @@ metafile = true
 
 [[files]]
 file = "mods/vivecraft.pw.toml"
-hash = "ea0413c80dea2f9214472f16e8dda2d7178e20255199256440f18962927e14ff"
+hash = "61f188cfc0503efea234dea27e31705964080882ef3f31d86bc9f7e68119a6c7"
 metafile = true
 
 [[files]]

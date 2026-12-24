@@ -1,12 +1,12 @@
 name = "Train Yard Season 3"
 author = "EternalBlade55"
-version = "3.2.0"
+version = "3.2.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "eb15ba8712c75b1f06246b3ec68f7a975e526ce304be60f4621d54a0637e4edb"
+hash = "40380bf182f0ff322db312dca1f1507deb54efb8a06983c15885d47b28921996"
 
 [versions]
 minecraft = "1.21.1"

@@ -1,0 +1,13 @@
+name = "Player Animation Library"
+filename = "PlayerAnimationLibNeoforge-1.1.7+mc.1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ha1mEyJS/versions/ohz9nn2P/PlayerAnimationLibNeoforge-1.1.7%2Bmc.1.21.1.jar"
+hash-format = "sha512"
+hash = "a7dd0fc4042799a3e5c537c21bd32fc8bd4b74212df64c74712fe0aa5418bef27257900dd7aa1297c6f28b45f36a77c7e7118e4704d7adc03d89b7893db743b4"
+
+[update]
+[update.modrinth]
+mod-id = "ha1mEyJS"
+version = "ohz9nn2P"
